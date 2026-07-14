@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:89b4fa,100:b0b0b0&height=200&section=header&text=TPickME&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:8a2a2a&height=200&section=header&text=TPickME&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/❄️%20Winter%20Mode-ON-89b4fa?style=for-the-badge&logo=snowflake&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4%EF%B8%8F-89b4fa?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/made%20with%20-Arch%20Linux-89b4fa?style=for-the-badge&logo=archlinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/❄️%20Winter%20Mode-ON-1a1a1a?style=for-the-badge&logo=snowflake&logoColor=8a2a2a" />
+  <img src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4%EF%B8%8F-1a1a1a?style=for-the-badge&logo=github&logoColor=8a2a2a" />
+  <img src="https://img.shields.io/badge/made%20with%20-Arch%20Linux-1a1a1a?style=for-the-badge&logo=archlinux&logoColor=8a2a2a" />
 </p>
 
 <p align="center">
@@ -15,19 +15,20 @@
 
 ---
 
-## 🌨️ О нас
+## <img src="https://i.pinimg.com/originals/22/f8/82/22f8829905251c8d1e88d81aed03c292.gif" width="33" /> О нас
 
-**TPickME** — это коллекция инструментов, рождённых в зимних вечерах за настройкой Arch Linux.  
-Здесь ты не найдёшь воды, только чистый код, свободу и уют киберпанка.
+**TPickME** — это лаборатория цифровой безопасности.  
+Мы создаём инструменты для **пентеста**, **анализа защищённости** и **этичного взлома**.
 
-Наша цель — дать людям **простой доступ** к сложным вещам:
-- 🛡️ Обход блокировок
-- 🎨 Редакторы кода
-- 📚 Обучение без скуки
+Наши продукты решают две задачи:
+- 🛡️ Защита систем от реальных угроз
+- ⚔️ Взлом легальных полигонов для проверки защиты
+
+Здесь нет воды. Только код, который ломает и защищает.
 
 ---
 
-## 📦 Наши проекты
+## <img src="https://i.pinimg.com/originals/22/f8/82/22f8829905251c8d1e88d81aed03c292.gif" width="33" /> Наши проекты
 
 | Проект | Описание | Ссылка |
 |--------|----------|--------|
@@ -37,7 +38,7 @@
 
 ---
 
-## 🧊 Стек технологий
+## <img src="https://i.pinimg.com/originals/22/f8/82/22f8829905251c8d1e88d81aed03c292.gif" width="33" /> Стек технологий
 
 <p align="center">
   <img src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
@@ -50,7 +51,7 @@
 
 ---
 
-## 🌙 Присоединяйся
+## <img src="https://i.pinimg.com/originals/22/f8/82/22f8829905251c8d1e88d81aed03c292.gif" width="33" /> Присоединяйся
 
 Хочешь внести свой вклад или просто согреться у нашего костра?  
 
@@ -61,5 +62,5 @@
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:89b4fa,100:b0b0b0&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:8a2a2a&height=100&section=footer" />
 </p>
