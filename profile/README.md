@@ -30,21 +30,19 @@
 
 ---
 
-## 🎯 Как попасть в команду
+## 🧊 Наши продукты
 
-Мы не берём «новичков» и не проводим собеседований.  
-**Есть только один способ войти в TPickME:**
+Мы строим экосистему инструментов для пентеста. Каждая линейка решает свою задачу:
 
-> Ты должен взломать наш боевой полигон.
-
-1. Перейди на сайт-мишень: `[скоро]`  
-2. Найди уязвимость и измени главную страницу.  
-3. Если ты сможешь это сделать — ты нам подходишь.  
-4. Если нет — иди дальше. Мы не тратим время на теорию.
+| Линейка | Стиль | Назначение | Репозиторий |
+|---------|-------|------------|-------------|
+| ❄️ **Ice** | Холод, минимализм | Поиск и анализ уязвимостей | [IceScan](https://github.com/TPickME/IceScan) |
+| 🌑 **Nightmare** | Хоррор, агрессия | Атаки и пентест | [NightmarePhish](https://github.com/TPickME/NightmarePhish) |
+| 👁️ **Veil** | Тени, скрытность | Обход защиты и анонимность | [VeilProxy](https://github.com/TPickME/VeilProxy) |
 
 ---
 
-## 📦 Наши проекты
+## 📦 Личные проекты автора
 
 | Проект | Описание | Ссылка |
 |--------|----------|--------|
@@ -54,10 +52,26 @@
 
 ---
 
+## 🎯 Как попасть в команду
+
+Мы не берём «новичков» и не проводим собеседований.  
+**Есть только один способ войти в TPickME:**
+
+> Ты должен взломать наш боевой полигон.
+
+1. Перейди на сайт-мишень: `[Скоро]`  
+2. Найди уязвимость и измени главную страницу.  
+3. Если ты сможешь это сделать — ты нам подходишь.  
+4. Если нет — иди дальше. Мы не тратим время на теорию.
+
+---
+
 ## 🧊 Стек технологий
 
 <p align="center">
   <img src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" />
   <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
