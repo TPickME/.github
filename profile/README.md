@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:080808,55:202020,100:424242&amp;height=185&amp;section=header&amp;text=TPickME&amp;fontSize=76&amp;fontColor=E8E8E8&amp;animation=fadeIn&amp;fontAlignY=36" alt="TPickME" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:050505,36:111111,72:333333,100:5C5C5C&amp;height=205&amp;section=header&amp;text=TPickME&amp;fontSize=82&amp;fontColor=E8E8E8&amp;animation=fadeIn&amp;fontAlignY=36" alt="TPickME" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Winter%20Mode-ON-181818?style=for-the-badge&amp;labelColor=2B2B2B&amp;logoColor=D8D8D8" alt="Winter Mode: On" />
+  <img src="https://img.shields.io/badge/Winter%20Mode-ON-181818?style=for-the-badge&amp;labelColor=343434&amp;logoColor=EEEEEE" alt="Winter Mode: On" />
   <img src="https://img.shields.io/badge/Open%20Source-181818?style=for-the-badge&amp;logo=github&amp;logoColor=D8D8D8" alt="Open Source" />
   <img src="https://img.shields.io/badge/Made%20with-Arch%20Linux-181818?style=for-the-badge&amp;labelColor=2B2B2B&amp;logo=archlinux&amp;logoColor=D8D8D8" alt="Made with Arch Linux" />
 </p>
@@ -11,6 +11,10 @@
 <p align="center">
   <strong>Cold code. Hot ideas.</strong><br>
   <sub>Founded by <a href="https://github.com/DeviRER">DeviRER</a></sub>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=3300&amp;pause=1200&amp;color=E2E2E2&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=44&amp;lines=Open-source+tools;Software+testing;Security+education" alt="Open-source tools · Software testing · Security education" />
 </p>
 
 ---
@@ -25,16 +29,18 @@ We build tools to find problems in code, check how software behaves, and practic
 
 | Project | Description |
 | :--- | :--- |
-| **IceScan** | A tool for finding and analyzing potential issues in code. |
-| [**VeilProxy**](https://github.com/TPickME/VeilProxy) | A lightweight PHP proxy for browsing and testing. |
+| ![IceScan](https://img.shields.io/badge/IceScan-1A1A1A?style=for-the-badge) | A tool for finding and analyzing potential issues in code. |
+| [![VeilProxy](https://img.shields.io/badge/VeilProxy-1A1A1A?style=for-the-badge&logo=php&logoColor=E3E3E3)](https://github.com/TPickME/VeilProxy) | A lightweight PHP proxy for browsing and testing. |
 
 ## ✦ Founder's Projects
 
 | Project | Description |
 | :--- | :--- |
-| [**DarkVPN**](https://github.com/DeviRER/Web-DarkVPN) | A directory of proxies for accessing restricted sites. |
-| [**TSandCode**](https://github.com/DeviRER/TSandCode) | An online HTML, CSS, and JavaScript editor. |
-| [**PHPNoFluff**](https://github.com/DeviRER/PHPNoFluff) | A short, practical guide to PHP. |
+| [![DarkVPN](https://img.shields.io/badge/DarkVPN-1A1A1A?style=for-the-badge&logo=github&logoColor=E3E3E3)](https://github.com/DeviRER/Web-DarkVPN) | A directory of proxies for accessing restricted sites. |
+| [![TSandCode](https://img.shields.io/badge/TSandCode-1A1A1A?style=for-the-badge&logo=javascript&logoColor=E3E3E3)](https://github.com/DeviRER/TSandCode) | An online HTML, CSS, and JavaScript editor. |
+| [![PHPNoFluff](https://img.shields.io/badge/PHPNoFluff-1A1A1A?style=for-the-badge&logo=php&logoColor=E3E3E3)](https://github.com/DeviRER/PHPNoFluff) | A short, practical guide to PHP. |
+
+---
 
 ## ✦ Contributing
 
@@ -54,6 +60,8 @@ We build tools to find problems in code, check how software behaves, and practic
   <img src="https://img.shields.io/badge/Arch%20Linux-181818?style=flat-square&amp;logo=archlinux&amp;logoColor=D8D8D8" alt="Arch Linux" />
   <img src="https://img.shields.io/badge/GitHub-181818?style=flat-square&amp;logo=github&amp;logoColor=D8D8D8" alt="GitHub" />
 </p>
+
+---
 
 ## ✦ Contact
 
